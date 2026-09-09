@@ -4,6 +4,53 @@ Reference for tmux keyboard shortcuts with the custom configuration.
 
 ---
 
+## Installation
+
+Quick and non-interactive setup via `install.sh`.
+
+### Requirements
+
+- `tmux`
+- `git`
+- `bash`
+
+### Quick Install
+
+```bash
+git clone https://github.com/matheusvir/tmux-config.git
+cd tmux-config
+chmod +x install.sh
+./install.sh
+```
+
+If you already have the repository cloned:
+
+```bash
+bash install.sh
+```
+
+One-liner without cloning (via curl):
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/matheusvir/tmux-config/main/install.sh | bash
+```
+
+Or with wget:
+
+```bash
+wget -qO- https://raw.githubusercontent.com/matheusvir/tmux-config/main/install.sh | bash
+```
+
+### What it does
+
+- Copies `.tmux.conf` to `~/.tmux.conf`
+- Installs TPM (`tmux-plugins/tpm`) if missing
+- Installs/updates all plugins non-interactively: `tpm`, `tmux-sensible`, `tmux2k`, `tmux-yank`, `tmux-resurrect`, `tmux-continuum`
+- Reloads tmux config (`tmux source-file ~/.tmux.conf`)
+- Only outputs `Installation completed successfully.` on success (silent otherwise)
+
+---
+
 ## Prefix Key
 
 - **`Ctrl+a`** - [CUSTOM] Prefix (all commands below require pressing the prefix first)
