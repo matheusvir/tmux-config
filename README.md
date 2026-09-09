@@ -1,9 +1,3 @@
-# Tmux Keybinds Reference
-
-Reference for tmux keyboard shortcuts with the custom configuration.
-
----
-
 ## Installation
 
 Quick and non-interactive setup via `install.sh`.
@@ -48,6 +42,12 @@ wget -qO- https://raw.githubusercontent.com/matheusvir/tmux-config/main/install.
 - Installs/updates all plugins non-interactively: `tpm`, `tmux-sensible`, `tmux2k`, `tmux-yank`, `tmux-resurrect`, `tmux-continuum`
 - Reloads tmux config (`tmux source-file ~/.tmux.conf`)
 - Only outputs `Installation completed successfully.` on success (silent otherwise)
+
+---
+
+## Tmux Keybinds Reference
+
+Reference for tmux keyboard shortcuts with the custom configuration.
 
 ---
 
